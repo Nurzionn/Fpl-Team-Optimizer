@@ -349,5 +349,44 @@
       "Evanilson",
       "N.Jackson"
     ]
+  },
+  {
+    "gameweek": 14,
+    "cost": 87.1,
+    "score": 53.1437168464076,
+    "squad_ids": [
+      385,
+      529,
+      87,
+      334,
+      60,
+      332,
+      112,
+      366,
+      68,
+      124,
+      183,
+      480,
+      249,
+      79,
+      295
+    ],
+    "squad_names": [
+      "Trafford",
+      "Roefs",
+      "Ajer",
+      "Muharemovi\u0107",
+      "Hill",
+      "Justin",
+      "Van Hecke",
+      "Wirtz",
+      "Tavernier",
+      "Gro\u00df",
+      "Rudoni",
+      "Gibbs-White",
+      "Barry",
+      "Evanilson",
+      "McBurnie"
+    ]
   }
 ]
