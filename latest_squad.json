@@ -10,7 +10,7 @@
       "team_code": 36,
       "team_id": 5,
       "position": 1,
-      "price": 48,
+      "price": 49,
       "total_points": 80,
       "form": 5.8,
       "points_per_game": 5.7,
@@ -364,7 +364,7 @@
       "team_code": 36,
       "team_id": 5,
       "position": 2,
-      "price": 54,
+      "price": 55,
       "total_points": 85,
       "form": 3.8,
       "points_per_game": 6.1,
@@ -886,7 +886,7 @@
       "is_starting": true
     }
   ],
-  "cost": 98.4,
+  "cost": 98.6,
   "score": 60.73998956150376,
   "gameweek": 15,
   "formation": "3-4-3",
@@ -902,7 +902,7 @@
         "team_code": 36,
         "team_id": 5,
         "position": 1,
-        "price": 48,
+        "price": 49,
         "total_points": 80,
         "form": 5.8,
         "points_per_game": 5.7,
@@ -1736,7 +1736,7 @@
         "team_code": 36,
         "team_id": 5,
         "position": 2,
-        "price": 54,
+        "price": 55,
         "total_points": 85,
         "form": 3.8,
         "points_per_game": 6.1,
@@ -2629,7 +2629,7 @@
         "team_code": 36,
         "team_id": 5,
         "position": 3,
-        "price": 64,
+        "price": 63,
         "total_points": 82,
         "form": 3.0,
         "points_per_game": 5.9,
@@ -3591,7 +3591,7 @@
       "team_code": 3,
       "team_id": 1,
       "position": 2,
-      "price": 57,
+      "price": 56,
       "total_points": 60,
       "form": 0.8,
       "points_per_game": 4.6,
@@ -3652,7 +3652,7 @@
       "team_code": 3,
       "team_id": 1,
       "position": 2,
-      "price": 48,
+      "price": 47,
       "total_points": 62,
       "form": 1.2,
       "points_per_game": 5.2,
@@ -4192,7 +4192,7 @@
       "is_starting": true
     }
   ],
-  "current_squad_cost": 101.6,
+  "current_squad_cost": 101.4,
   "current_squad_score": 45.92,
   "current_formation": "3-4-3",
   "suggested_transfers": [
@@ -4211,5 +4211,5 @@
       "uses_free_transfer": false
     }
   ],
-  "analysis": "1) **Haaland** mant\u00e9m-se imprescind\u00edvel (xpts90+bps90 dominantes). **De Cuyper** \u00e9 valor excecional para defesa (6.4 xpts90, 24.3 bps90, fixtures acess\u00edveis). **Tavernier** tamb\u00e9m forte mas pr\u00f3ximo jogo no Arsenal (dif.5) \u00e9 risco imediato a vigiar \u2014 pode sair caro esta jornada.\n\n2) **Haaland** \u2014 apesar do empate de score com Wirtz, tem bps90 e xpts90 superiores, com Chelsea em casa como desafio razo\u00e1vel.\n\n3) **Jackson\u2192Calvert-Lewin** vale claramente: ganho l\u00edquido de 2.5 sem custo de pontos, fixtures favor\u00e1veis. Fazer primeiro. **McGinn\u2192Rudoni** n\u00e3o compensa: pagar -4pts para ganho l\u00edquido negativo (-1.7) \u00e9 mau neg\u00f3cio \u2014 adiar ou ignorar."
+  "analysis": "1) **Haaland** mant\u00e9m-se imprescind\u00edvel (xpts90+bps90 dominantes). **Wirtz** com fixture acess\u00edvel \u00e9 a pick de m\u00e9dio valor. **De Cuyper** surpreende com xpts90=2.2 e bps90=24.3 a bom pre\u00e7o. \u26a0 **McBurnie** em risco \u2014 jogos dif\u00edceis seguidos (MCI fora dif.5, LIV casa dif.4).\n\n2) **Haaland** \u2014 CHE em casa \u00e9 o pior fixture mas bps90/xpts90 superiores justificam a bra\u00e7adeira face a Wirtz e Barnes.\n\n3) **Jackson\u2192Calvert-Lewin** vale claramente: livre, ganho l\u00edquido positivo (+2.5), fixture favor\u00e1vel. Faz primeiro. **McGinn\u2192Rudoni** n\u00e3o vale \u2014 pagar -4pts para ganho l\u00edquido negativo (-1.7) \u00e9 mau neg\u00f3cio; adiar ou ignorar."
 }
