@@ -427,5 +427,44 @@
       "Calvert-Lewin",
       "McBurnie"
     ]
+  },
+  {
+    "gameweek": 16,
+    "cost": 97.7,
+    "score": 56.18106165653156,
+    "squad_ids": [
+      82,
+      109,
+      334,
+      60,
+      115,
+      330,
+      449,
+      366,
+      453,
+      86,
+      480,
+      183,
+      411,
+      346,
+      295
+    ],
+    "squad_names": [
+      "Kelleher",
+      "Verbruggen",
+      "Muharemovi\u0107",
+      "Hill",
+      "De Cuyper",
+      "Bogle",
+      "Hall",
+      "Wirtz",
+      "Barnes",
+      "Lewis-Potter",
+      "Gibbs-White",
+      "Rudoni",
+      "Haaland",
+      "Calvert-Lewin",
+      "McBurnie"
+    ]
   }
 ]
