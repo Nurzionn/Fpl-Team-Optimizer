@@ -430,8 +430,8 @@
   },
   {
     "gameweek": 16,
-    "cost": 95.8,
-    "score": 59.31694577706068,
+    "cost": 97.3,
+    "score": 59.15127571574412,
     "squad_ids": [
       572,
       82,
@@ -447,7 +447,7 @@
       183,
       411,
       346,
-      295
+      166
     ],
     "squad_names": [
       "Tzolakis",
@@ -464,7 +464,7 @@
       "Rudoni",
       "Haaland",
       "Calvert-Lewin",
-      "McBurnie"
+      "N.Jackson"
     ]
   }
 ]

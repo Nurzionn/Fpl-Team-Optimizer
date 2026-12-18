@@ -706,7 +706,7 @@
         }
       ],
       "gw_note": "",
-      "is_starting": false
+      "is_starting": true
     },
     {
       "id": 411,
@@ -782,8 +782,8 @@
       "form": 6.6,
       "points_per_game": 4.8,
       "minutes": 1299,
-      "status": "a",
-      "chance_of_playing": 100,
+      "status": "d",
+      "chance_of_playing": 75,
       "xgi": 8.31,
       "xgc": 16.0,
       "expected_goals": 7.57,
@@ -791,7 +791,7 @@
       "bps": 269,
       "bonus": 11,
       "starts": 15,
-      "news": "",
+      "news": "Knock - 75% chance of playing",
       "penalties_order": 1,
       "xpts90": 2.6,
       "reliability": 1.0,
@@ -827,69 +827,69 @@
       "is_starting": true
     },
     {
-      "id": 295,
-      "name": "Oli McBurnie",
-      "web_name": "McBurnie",
-      "code": 169432,
-      "team": "Hull City",
-      "team_short": "HUL",
-      "team_code": 88,
-      "team_id": 11,
+      "id": 166,
+      "name": "Nicolas Jackson",
+      "web_name": "N.Jackson",
+      "code": 517052,
+      "team": "Aston Villa",
+      "team_short": "AVL",
+      "team_code": 7,
+      "team_id": 2,
       "position": 4,
-      "price": 56,
-      "total_points": 73,
-      "form": 7.0,
-      "points_per_game": 5.2,
-      "minutes": 1204,
-      "status": "d",
-      "chance_of_playing": 75,
-      "xgi": 5.63,
-      "xgc": 18.57,
-      "expected_goals": 5.22,
-      "expected_assists": 0.41,
-      "bps": 290,
-      "bonus": 12,
+      "price": 71,
+      "total_points": 81,
+      "form": 5.4,
+      "points_per_game": 5.8,
+      "minutes": 1098,
+      "status": "a",
+      "chance_of_playing": null,
+      "xgi": 7.68,
+      "xgc": 14.73,
+      "expected_goals": 6.46,
+      "expected_assists": 1.22,
+      "bps": 372,
+      "bonus": 15,
       "starts": 14,
-      "news": "Thigh injury - 75% chance of playing",
-      "penalties_order": 1,
-      "xpts90": 2.0,
+      "news": "",
+      "penalties_order": 3,
+      "xpts90": 2.42,
       "reliability": 1.0,
       "nailedness": 0.93,
-      "score": 4.00583738372093,
+      "score": 3.8401673224043718,
       "fixtures": [
         {
-          "opponent": "MCI",
+          "opponent": "CHE",
           "is_home": false,
-          "difficulty": 5,
-          "gw": 16
-        },
-        {
-          "opponent": "LIV",
-          "is_home": true,
           "difficulty": 4,
-          "gw": 17
+          "gw": 16
         },
         {
           "opponent": "LEE",
           "is_home": true,
           "difficulty": 3,
+          "gw": 17
+        },
+        {
+          "opponent": "LIV",
+          "is_home": true,
+          "difficulty": 4,
           "gw": 18
         },
         {
-          "opponent": "SUN",
+          "opponent": "BOU",
           "is_home": false,
           "difficulty": 3,
           "gw": 19
         }
       ],
       "gw_note": "",
-      "is_starting": true
+      "is_starting": false
     }
   ],
-  "cost": 95.8,
-  "score": 59.31694577706068,
+  "cost": 97.3,
+  "score": 59.15127571574412,
   "gameweek": 16,
-  "formation": "3-4-3",
+  "formation": "3-5-2",
   "top_players": {
     "1": [
       {
@@ -1919,8 +1919,8 @@
         "form": 4.8,
         "points_per_game": 4.7,
         "minutes": 1260,
-        "status": "d",
-        "chance_of_playing": 75,
+        "status": "a",
+        "chance_of_playing": 100,
         "xgi": 1.65,
         "xgc": 22.67,
         "expected_goals": 1.25,
@@ -1928,7 +1928,7 @@
         "bps": 224,
         "bonus": 1,
         "starts": 14,
-        "news": "Illness - 75% chance of playing",
+        "news": "",
         "penalties_order": null,
         "xpts90": 0.62,
         "reliability": 1.0,
@@ -2380,7 +2380,7 @@
           }
         ],
         "gw_note": "",
-        "is_starting": false,
+        "is_starting": true,
         "is_selected": true
       },
       {
@@ -2393,7 +2393,7 @@
         "team_code": 3,
         "team_id": 1,
         "position": 3,
-        "price": 66,
+        "price": 67,
         "total_points": 75,
         "form": 5.0,
         "points_per_game": 5.0,
@@ -2755,8 +2755,8 @@
         "form": 6.6,
         "points_per_game": 4.8,
         "minutes": 1299,
-        "status": "a",
-        "chance_of_playing": 100,
+        "status": "d",
+        "chance_of_playing": 75,
         "xgi": 8.31,
         "xgc": 16.0,
         "expected_goals": 7.57,
@@ -2764,7 +2764,7 @@
         "bps": 269,
         "bonus": 11,
         "starts": 15,
-        "news": "",
+        "news": "Knock - 75% chance of playing",
         "penalties_order": 1,
         "xpts90": 2.6,
         "reliability": 1.0,
@@ -2792,66 +2792,6 @@
           {
             "opponent": "EVE",
             "is_home": true,
-            "difficulty": 3,
-            "gw": 19
-          }
-        ],
-        "gw_note": "",
-        "is_starting": true,
-        "is_selected": true
-      },
-      {
-        "id": 295,
-        "name": "Oli McBurnie",
-        "web_name": "McBurnie",
-        "code": 169432,
-        "team": "Hull City",
-        "team_short": "HUL",
-        "team_code": 88,
-        "team_id": 11,
-        "position": 4,
-        "price": 56,
-        "total_points": 73,
-        "form": 7.0,
-        "points_per_game": 5.2,
-        "minutes": 1204,
-        "status": "d",
-        "chance_of_playing": 75,
-        "xgi": 5.63,
-        "xgc": 18.57,
-        "expected_goals": 5.22,
-        "expected_assists": 0.41,
-        "bps": 290,
-        "bonus": 12,
-        "starts": 14,
-        "news": "Thigh injury - 75% chance of playing",
-        "penalties_order": 1,
-        "xpts90": 2.0,
-        "reliability": 1.0,
-        "nailedness": 0.93,
-        "score": 4.00583738372093,
-        "fixtures": [
-          {
-            "opponent": "MCI",
-            "is_home": false,
-            "difficulty": 5,
-            "gw": 16
-          },
-          {
-            "opponent": "LIV",
-            "is_home": true,
-            "difficulty": 4,
-            "gw": 17
-          },
-          {
-            "opponent": "LEE",
-            "is_home": true,
-            "difficulty": 3,
-            "gw": 18
-          },
-          {
-            "opponent": "SUN",
-            "is_home": false,
             "difficulty": 3,
             "gw": 19
           }
@@ -2917,7 +2857,8 @@
           }
         ],
         "gw_note": "",
-        "is_selected": false
+        "is_starting": false,
+        "is_selected": true
       },
       {
         "id": 249,
@@ -3265,6 +3206,65 @@
           },
           {
             "opponent": "CRY",
+            "is_home": true,
+            "difficulty": 2,
+            "gw": 19
+          }
+        ],
+        "gw_note": "",
+        "is_selected": false
+      },
+      {
+        "id": 167,
+        "name": "Liam Delap",
+        "web_name": "Delap",
+        "code": 463034,
+        "team": "Nott'm Forest",
+        "team_short": "NFO",
+        "team_code": 17,
+        "team_id": 18,
+        "position": 4,
+        "price": 53,
+        "total_points": 46,
+        "form": 3.2,
+        "points_per_game": 3.5,
+        "minutes": 993,
+        "status": "a",
+        "chance_of_playing": 100,
+        "xgi": 5.01,
+        "xgc": 15.99,
+        "expected_goals": 4.22,
+        "expected_assists": 0.79,
+        "bps": 186,
+        "bonus": 5,
+        "starts": 12,
+        "news": "",
+        "penalties_order": 3,
+        "xpts90": 1.74,
+        "reliability": 1.0,
+        "nailedness": 0.8,
+        "score": 2.2141622356495465,
+        "fixtures": [
+          {
+            "opponent": "EVE",
+            "is_home": true,
+            "difficulty": 3,
+            "gw": 16
+          },
+          {
+            "opponent": "MUN",
+            "is_home": false,
+            "difficulty": 3,
+            "gw": 17
+          },
+          {
+            "opponent": "NEW",
+            "is_home": false,
+            "difficulty": 3,
+            "gw": 18
+          },
+          {
+            "opponent": "FUL",
             "is_home": true,
             "difficulty": 2,
             "gw": 19
@@ -4126,9 +4126,9 @@
         }
       ],
       "gw_note": "",
+      "is_starting": true,
       "is_captain": false,
-      "is_vice_captain": true,
-      "is_starting": true
+      "is_vice_captain": true
     },
     {
       "id": 79,
@@ -4211,5 +4211,5 @@
       "uses_free_transfer": false
     }
   ],
-  "analysis": "1) **Haaland** mant\u00e9m-se indispens\u00e1vel (xpts90 3.65, bps90 29.3, agenda equilibrada). **Gro\u00df** \u00e9 a melhor escolha de m\u00e9dio barato com xpts90 2.61 e agenda suave (IPS, FUL, MUN). **McBurnie** \u26a0 \u00e9 o risco: 75% de jogar contra MCI fora (dificuldade 5) \u2014 alto risco, baixa esperan\u00e7a.\n\n2) **Capit\u00e3o: Haaland** (score 5.0, o mais alto, agenda acess\u00edvel em casa contra HUL).\n\n3) **Pickford\u2192Kelleher** vale claramente: free transfer, ganho l\u00edquido 2.2, sem custo. Faz primeiro. **Calafiori\u2192Hill** n\u00e3o compensa: paga -4 pontos e ganho l\u00edquido negativo (-1.9). Evitar."
+  "analysis": "1) **Haaland** mant\u00e9m-se imprescind\u00edvel (xpts90 e bps90 no topo, fixture equilibrado). **Gro\u00df** \u00e9 a melhor escolha pela rela\u00e7\u00e3o qualidade/pre\u00e7o com fixture excelente. **De Cuyper** aproveita os mesmos jogos f\u00e1ceis do BHA. \u26a0 Risco: **Calvert-Lewin** com alerta de les\u00e3o \u2014 25% de n\u00e3o jogar compromete o rendimento.\n\n---\n\n2) **Capit\u00e3o: Haaland**. Score mais alto (5.0), xpts90 e bps90 superiores, fixture acess\u00edvel em casa contra HUL.\n\n---\n\n3) **Pickford\u2192Kelleher** vale claramente: livre, ganho l\u00edquido de +2.2, sem custo de transfer\u00eancia. Faz primeiro (e possivelmente \u00fanico). **Calafiori\u2192Hill** n\u00e3o compensa: paga -4 pontos e ganho l\u00edquido negativo (-1.9). Evitar."
 }
