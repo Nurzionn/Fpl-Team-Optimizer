@@ -466,5 +466,44 @@
       "Calvert-Lewin",
       "N.Jackson"
     ]
+  },
+  {
+    "gameweek": 17,
+    "cost": 96.3,
+    "score": 54.97071004735334,
+    "squad_ids": [
+      572,
+      109,
+      60,
+      449,
+      115,
+      279,
+      87,
+      453,
+      366,
+      86,
+      124,
+      183,
+      411,
+      346,
+      166
+    ],
+    "squad_names": [
+      "Tzolakis",
+      "Verbruggen",
+      "Hill",
+      "Hall",
+      "De Cuyper",
+      "Ajayi",
+      "Ajer",
+      "Barnes",
+      "Wirtz",
+      "Lewis-Potter",
+      "Gro\u00df",
+      "Rudoni",
+      "Haaland",
+      "Calvert-Lewin",
+      "N.Jackson"
+    ]
   }
 ]
