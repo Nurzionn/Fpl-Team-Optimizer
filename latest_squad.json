@@ -1,6 +1,65 @@
 {
   "squad": [
     {
+      "id": 109,
+      "name": "Bart Verbruggen",
+      "web_name": "Verbruggen",
+      "code": 489639,
+      "team": "Brighton",
+      "team_short": "BHA",
+      "team_code": 36,
+      "team_id": 5,
+      "position": 1,
+      "price": 50,
+      "total_points": 90,
+      "form": 6.2,
+      "points_per_game": 5.6,
+      "minutes": 1440,
+      "status": "a",
+      "chance_of_playing": null,
+      "xgi": 0.23,
+      "xgc": 21.38,
+      "expected_goals": 0.0,
+      "expected_assists": 0.23,
+      "bps": 379,
+      "bonus": 12,
+      "starts": 16,
+      "news": "",
+      "penalties_order": null,
+      "xpts90": 0.04,
+      "reliability": 1.0,
+      "nailedness": 1.0,
+      "score": 3.7839590277777773,
+      "fixtures": [
+        {
+          "opponent": "FUL",
+          "is_home": false,
+          "difficulty": 2,
+          "gw": 17
+        },
+        {
+          "opponent": "TOT",
+          "is_home": false,
+          "difficulty": 3,
+          "gw": 18
+        },
+        {
+          "opponent": "MUN",
+          "is_home": true,
+          "difficulty": 2,
+          "gw": 19
+        },
+        {
+          "opponent": "BOU",
+          "is_home": true,
+          "difficulty": 3,
+          "gw": 20
+        }
+      ],
+      "gw_note": "",
+      "is_starting": true
+    },
+    {
       "id": 385,
       "name": "James Trafford",
       "web_name": "Trafford",
@@ -53,65 +112,6 @@
           "opponent": "MCI",
           "is_home": true,
           "difficulty": 4,
-          "gw": 20
-        }
-      ],
-      "gw_note": "",
-      "is_starting": true
-    },
-    {
-      "id": 572,
-      "name": "Konstantinos Tzolakis",
-      "web_name": "Tzolakis",
-      "code": 473284,
-      "team": "Hull City",
-      "team_short": "HUL",
-      "team_code": 88,
-      "team_id": 11,
-      "position": 1,
-      "price": 47,
-      "total_points": 84,
-      "form": 5.0,
-      "points_per_game": 5.2,
-      "minutes": 1440,
-      "status": "a",
-      "chance_of_playing": null,
-      "xgi": 0.0,
-      "xgc": 24.26,
-      "expected_goals": 0.0,
-      "expected_assists": 0.0,
-      "bps": 376,
-      "bonus": 15,
-      "starts": 16,
-      "news": "",
-      "penalties_order": null,
-      "xpts90": 0.0,
-      "reliability": 1.0,
-      "nailedness": 1.0,
-      "score": 3.076194444444444,
-      "fixtures": [
-        {
-          "opponent": "LIV",
-          "is_home": true,
-          "difficulty": 4,
-          "gw": 17
-        },
-        {
-          "opponent": "LEE",
-          "is_home": true,
-          "difficulty": 3,
-          "gw": 18
-        },
-        {
-          "opponent": "SUN",
-          "is_home": false,
-          "difficulty": 3,
-          "gw": 19
-        },
-        {
-          "opponent": "NFO",
-          "is_home": false,
-          "difficulty": 3,
           "gw": 20
         }
       ],
@@ -423,7 +423,7 @@
       "team_code": 4,
       "team_id": 17,
       "position": 3,
-      "price": 65,
+      "price": 66,
       "total_points": 98,
       "form": 9.4,
       "points_per_game": 6.1,
@@ -541,7 +541,7 @@
       "team_code": 36,
       "team_id": 5,
       "position": 3,
-      "price": 50,
+      "price": 51,
       "total_points": 89,
       "form": 7.0,
       "points_per_game": 5.6,
@@ -591,94 +591,35 @@
       "is_starting": true
     },
     {
-      "id": 124,
-      "name": "Pascal Gro\u00df",
-      "web_name": "Gro\u00df",
-      "code": 60307,
-      "team": "Brighton",
-      "team_short": "BHA",
-      "team_code": 36,
-      "team_id": 5,
-      "position": 3,
-      "price": 64,
-      "total_points": 100,
-      "form": 5.2,
-      "points_per_game": 6.2,
-      "minutes": 1420,
-      "status": "a",
-      "chance_of_playing": null,
-      "xgi": 8.86,
-      "xgc": 21.21,
-      "expected_goals": 4.57,
-      "expected_assists": 4.29,
-      "bps": 407,
-      "bonus": 14,
-      "starts": 16,
-      "news": "",
-      "penalties_order": 1,
-      "xpts90": 2.61,
-      "reliability": 1.0,
-      "nailedness": 1.0,
-      "score": 4.381507981220658,
-      "fixtures": [
-        {
-          "opponent": "FUL",
-          "is_home": false,
-          "difficulty": 2,
-          "gw": 17
-        },
-        {
-          "opponent": "TOT",
-          "is_home": false,
-          "difficulty": 3,
-          "gw": 18
-        },
-        {
-          "opponent": "MUN",
-          "is_home": true,
-          "difficulty": 2,
-          "gw": 19
-        },
-        {
-          "opponent": "BOU",
-          "is_home": true,
-          "difficulty": 3,
-          "gw": 20
-        }
-      ],
-      "gw_note": "",
-      "is_starting": true
-    },
-    {
-      "id": 86,
-      "name": "Keane Lewis-Potter",
-      "web_name": "Lewis-Potter",
-      "code": 249231,
+      "id": 95,
+      "name": "Dango Ouattara",
+      "web_name": "O.Dango",
+      "code": 533463,
       "team": "Brentford",
       "team_short": "BRE",
       "team_code": 94,
       "team_id": 4,
       "position": 3,
-      "price": 57,
-      "total_points": 73,
-      "form": 5.7,
-      "points_per_game": 4.6,
-      "minutes": 1217,
+      "price": 64,
+      "total_points": 68,
+      "form": 7.8,
+      "points_per_game": 4.2,
+      "minutes": 893,
       "status": "a",
       "chance_of_playing": null,
-      "xgi": 4.86,
-      "xgc": 22.39,
-      "expected_goals": 2.91,
-      "expected_assists": 1.95,
-      "bps": 299,
-      "bonus": 9,
-      "starts": 16,
+      "xgi": 4.1,
+      "xgc": 16.54,
+      "expected_goals": 2.58,
+      "expected_assists": 1.52,
+      "bps": 262,
+      "bonus": 8,
+      "starts": 12,
       "news": "",
       "penalties_order": null,
-      "xpts90": 1.51,
+      "xpts90": 1.76,
       "reliability": 1.0,
-      "nailedness": 1.0,
-      "score": 3.854858874281019,
+      "nailedness": 0.75,
+      "score": 3.807969036954088,
       "fixtures": [
         {
           "opponent": "IPS",
@@ -707,6 +648,65 @@
       ],
       "gw_note": "",
       "is_starting": true
+    },
+    {
+      "id": 183,
+      "name": "Jack Rudoni",
+      "web_name": "Rudoni",
+      "code": 480457,
+      "team": "Coventry City",
+      "team_short": "COV",
+      "team_code": 9,
+      "team_id": 7,
+      "position": 3,
+      "price": 51,
+      "total_points": 73,
+      "form": 4.8,
+      "points_per_game": 4.6,
+      "minutes": 1215,
+      "status": "d",
+      "chance_of_playing": 75,
+      "xgi": 6.3,
+      "xgc": 21.56,
+      "expected_goals": 3.51,
+      "expected_assists": 2.79,
+      "bps": 322,
+      "bonus": 7,
+      "starts": 15,
+      "news": "Shoulder injury - 75% chance of playing",
+      "penalties_order": 1,
+      "xpts90": 2.27,
+      "reliability": 1.0,
+      "nailedness": 0.94,
+      "score": 3.3761978356481483,
+      "fixtures": [
+        {
+          "opponent": "CHE",
+          "is_home": true,
+          "difficulty": 3,
+          "gw": 17
+        },
+        {
+          "opponent": "BRE",
+          "is_home": true,
+          "difficulty": 3,
+          "gw": 18
+        },
+        {
+          "opponent": "LIV",
+          "is_home": false,
+          "difficulty": 4,
+          "gw": 19
+        },
+        {
+          "opponent": "IPS",
+          "is_home": false,
+          "difficulty": 2,
+          "gw": 20
+        }
+      ],
+      "gw_note": "",
+      "is_starting": false
     },
     {
       "id": 411,
@@ -836,7 +836,7 @@
       "team_code": 7,
       "team_id": 2,
       "position": 4,
-      "price": 71,
+      "price": 70,
       "total_points": 83,
       "form": 5.4,
       "points_per_game": 5.5,
@@ -883,13 +883,13 @@
         }
       ],
       "gw_note": "",
-      "is_starting": false
+      "is_starting": true
     }
   ],
-  "cost": 100.0,
-  "score": 62.22993505845486,
+  "cost": 99.8,
+  "score": 61.885499658888754,
   "gameweek": 17,
-  "formation": "3-5-2",
+  "formation": "3-4-3",
   "top_players": {
     "1": [
       {
@@ -949,7 +949,8 @@
           }
         ],
         "gw_note": "",
-        "is_selected": false
+        "is_starting": true,
+        "is_selected": true
       },
       {
         "id": 385,
@@ -1008,7 +1009,7 @@
           }
         ],
         "gw_note": "",
-        "is_starting": true,
+        "is_starting": false,
         "is_selected": true
       },
       {
@@ -1068,8 +1069,7 @@
           }
         ],
         "gw_note": "",
-        "is_starting": false,
-        "is_selected": true
+        "is_selected": false
       },
       {
         "id": 567,
@@ -1435,7 +1435,7 @@
         "team_code": 43,
         "team_id": 15,
         "position": 1,
-        "price": 54,
+        "price": 53,
         "total_points": 49,
         "form": 2.8,
         "points_per_game": 3.1,
@@ -1675,7 +1675,7 @@
         "team_code": 2,
         "team_id": 13,
         "position": 2,
-        "price": 54,
+        "price": 55,
         "total_points": 85,
         "form": 5.4,
         "points_per_game": 5.3,
@@ -1794,7 +1794,7 @@
         "team_code": 91,
         "team_id": 3,
         "position": 2,
-        "price": 59,
+        "price": 60,
         "total_points": 82,
         "form": 5.2,
         "points_per_game": 5.1,
@@ -2093,7 +2093,7 @@
         "team_code": 4,
         "team_id": 17,
         "position": 3,
-        "price": 65,
+        "price": 66,
         "total_points": 98,
         "form": 9.4,
         "points_per_game": 6.1,
@@ -2213,7 +2213,7 @@
         "team_code": 36,
         "team_id": 5,
         "position": 3,
-        "price": 50,
+        "price": 51,
         "total_points": 89,
         "form": 7.0,
         "points_per_game": 5.6,
@@ -2320,8 +2320,7 @@
           }
         ],
         "gw_note": "",
-        "is_starting": true,
-        "is_selected": true
+        "is_selected": false
       },
       {
         "id": 366,
@@ -2442,35 +2441,35 @@
         "is_selected": false
       },
       {
-        "id": 86,
-        "name": "Keane Lewis-Potter",
-        "web_name": "Lewis-Potter",
-        "code": 249231,
+        "id": 95,
+        "name": "Dango Ouattara",
+        "web_name": "O.Dango",
+        "code": 533463,
         "team": "Brentford",
         "team_short": "BRE",
         "team_code": 94,
         "team_id": 4,
         "position": 3,
-        "price": 57,
-        "total_points": 73,
-        "form": 5.7,
-        "points_per_game": 4.6,
-        "minutes": 1217,
+        "price": 64,
+        "total_points": 68,
+        "form": 7.8,
+        "points_per_game": 4.2,
+        "minutes": 893,
         "status": "a",
         "chance_of_playing": null,
-        "xgi": 4.86,
-        "xgc": 22.39,
-        "expected_goals": 2.91,
-        "expected_assists": 1.95,
-        "bps": 299,
-        "bonus": 9,
-        "starts": 16,
+        "xgi": 4.1,
+        "xgc": 16.54,
+        "expected_goals": 2.58,
+        "expected_assists": 1.52,
+        "bps": 262,
+        "bonus": 8,
+        "starts": 12,
         "news": "",
         "penalties_order": null,
-        "xpts90": 1.51,
+        "xpts90": 1.76,
         "reliability": 1.0,
-        "nailedness": 1.0,
-        "score": 3.854858874281019,
+        "nailedness": 0.75,
+        "score": 3.807969036954088,
         "fixtures": [
           {
             "opponent": "IPS",
@@ -2810,7 +2809,7 @@
         "team_code": 7,
         "team_id": 2,
         "position": 4,
-        "price": 71,
+        "price": 70,
         "total_points": 83,
         "form": 5.4,
         "points_per_game": 5.5,
@@ -2857,7 +2856,7 @@
           }
         ],
         "gw_note": "",
-        "is_starting": false,
+        "is_starting": true,
         "is_selected": true
       },
       {
@@ -2872,7 +2871,7 @@
         "position": 4,
         "price": 57,
         "total_points": 76,
-        "form": 3.5,
+        "form": 3.8,
         "points_per_game": 4.8,
         "minutes": 1332,
         "status": "a",
@@ -2889,7 +2888,7 @@
         "xpts90": 2.98,
         "reliability": 1.0,
         "nailedness": 1.0,
-        "score": 3.323378753753753,
+        "score": 3.426628753753753,
         "fixtures": [
           {
             "opponent": "SUN",
@@ -2929,7 +2928,7 @@
         "team_code": 3,
         "team_id": 1,
         "position": 4,
-        "price": 74,
+        "price": 75,
         "total_points": 65,
         "form": 5.0,
         "points_per_game": 4.1,
@@ -2988,7 +2987,7 @@
         "team_code": 91,
         "team_id": 3,
         "position": 4,
-        "price": 68,
+        "price": 67,
         "total_points": 82,
         "form": 3.0,
         "points_per_game": 5.1,
@@ -3097,65 +3096,6 @@
         "is_selected": false
       },
       {
-        "id": 223,
-        "name": "Jean-Philippe Mateta",
-        "web_name": "Mateta",
-        "code": 231747,
-        "team": "Crystal Palace",
-        "team_short": "CRY",
-        "team_code": 31,
-        "team_id": 8,
-        "position": 4,
-        "price": 64,
-        "total_points": 38,
-        "form": 7.0,
-        "points_per_game": 4.8,
-        "minutes": 489,
-        "status": "d",
-        "chance_of_playing": 75,
-        "xgi": 4.98,
-        "xgc": 8.71,
-        "expected_goals": 4.92,
-        "expected_assists": 0.06,
-        "bps": 144,
-        "bonus": 7,
-        "starts": 7,
-        "news": "Thigh injury - 75% chance of playing",
-        "penalties_order": 1,
-        "xpts90": 4.01,
-        "reliability": 1.0,
-        "nailedness": 0.44,
-        "score": 2.89203782974808,
-        "fixtures": [
-          {
-            "opponent": "ARS",
-            "is_home": true,
-            "difficulty": 4,
-            "gw": 17
-          },
-          {
-            "opponent": "BOU",
-            "is_home": true,
-            "difficulty": 3,
-            "gw": 18
-          },
-          {
-            "opponent": "BRE",
-            "is_home": false,
-            "difficulty": 4,
-            "gw": 19
-          },
-          {
-            "opponent": "CHE",
-            "is_home": true,
-            "difficulty": 3,
-            "gw": 20
-          }
-        ],
-        "gw_note": "",
-        "is_selected": false
-      },
-      {
         "id": 379,
         "name": "Alexander Isak",
         "web_name": "Isak",
@@ -3224,9 +3164,9 @@
         "team_code": 94,
         "team_id": 4,
         "position": 4,
-        "price": 78,
+        "price": 79,
         "total_points": 46,
-        "form": 2.7,
+        "form": 3.2,
         "points_per_game": 3.5,
         "minutes": 1084,
         "status": "a",
@@ -3243,7 +3183,7 @@
         "xpts90": 2.81,
         "reliability": 1.0,
         "nailedness": 0.81,
-        "score": 2.4700421817343168,
+        "score": 2.629674994234317,
         "fixtures": [
           {
             "opponent": "IPS",
@@ -3267,6 +3207,65 @@
             "opponent": "ARS",
             "is_home": false,
             "difficulty": 5,
+            "gw": 20
+          }
+        ],
+        "gw_note": "",
+        "is_selected": false
+      },
+      {
+        "id": 138,
+        "name": "Charalampos Kostoulas",
+        "web_name": "Kostoulas",
+        "code": 647850,
+        "team": "Brighton",
+        "team_short": "BHA",
+        "team_code": 36,
+        "team_id": 5,
+        "position": 4,
+        "price": 54,
+        "total_points": 61,
+        "form": 2.6,
+        "points_per_game": 3.8,
+        "minutes": 994,
+        "status": "a",
+        "chance_of_playing": null,
+        "xgi": 4.22,
+        "xgc": 15.17,
+        "expected_goals": 3.81,
+        "expected_assists": 0.41,
+        "bps": 270,
+        "bonus": 8,
+        "starts": 12,
+        "news": "",
+        "penalties_order": null,
+        "xpts90": 1.49,
+        "reliability": 1.0,
+        "nailedness": 0.75,
+        "score": 2.0365058601609656,
+        "fixtures": [
+          {
+            "opponent": "FUL",
+            "is_home": false,
+            "difficulty": 2,
+            "gw": 17
+          },
+          {
+            "opponent": "TOT",
+            "is_home": false,
+            "difficulty": 3,
+            "gw": 18
+          },
+          {
+            "opponent": "MUN",
+            "is_home": true,
+            "difficulty": 2,
+            "gw": 19
+          },
+          {
+            "opponent": "BOU",
+            "is_home": true,
+            "difficulty": 3,
             "gw": 20
           }
         ],
@@ -3333,9 +3332,9 @@
         }
       ],
       "gw_note": "",
-      "is_starting": true,
       "is_captain": false,
-      "is_vice_captain": false
+      "is_vice_captain": false,
+      "is_starting": true
     },
     {
       "id": 226,
@@ -3349,7 +3348,7 @@
       "position": 1,
       "price": 55,
       "total_points": 48,
-      "form": 1.5,
+      "form": 1.6,
       "points_per_game": 3.0,
       "minutes": 1440,
       "status": "a",
@@ -3366,7 +3365,7 @@
       "xpts90": 0.02,
       "reliability": 1.0,
       "nailedness": 1.0,
-      "score": 1.3082635416666666,
+      "score": 1.3426802083333333,
       "fixtures": [
         {
           "opponent": "SUN",
@@ -3652,7 +3651,7 @@
       "team_code": 3,
       "team_id": 1,
       "position": 2,
-      "price": 46,
+      "price": 45,
       "total_points": 63,
       "form": 1.0,
       "points_per_game": 4.8,
@@ -3713,7 +3712,7 @@
       "team_code": 4,
       "team_id": 17,
       "position": 3,
-      "price": 65,
+      "price": 66,
       "total_points": 98,
       "form": 9.4,
       "points_per_game": 6.1,
@@ -3821,9 +3820,9 @@
         }
       ],
       "gw_note": "",
-      "is_starting": true,
       "is_captain": false,
-      "is_vice_captain": false
+      "is_vice_captain": false,
+      "is_starting": true
     },
     {
       "id": 366,
@@ -4079,7 +4078,7 @@
       "team_code": 7,
       "team_id": 2,
       "position": 4,
-      "price": 71,
+      "price": 70,
       "total_points": 83,
       "form": 5.4,
       "points_per_game": 5.5,
@@ -4140,7 +4139,7 @@
       "team_code": 91,
       "team_id": 3,
       "position": 4,
-      "price": 68,
+      "price": 67,
       "total_points": 82,
       "form": 3.0,
       "points_per_game": 5.1,
@@ -4192,24 +4191,24 @@
       "is_starting": false
     }
   ],
-  "current_squad_cost": 101.2,
-  "current_squad_score": 52.02,
+  "current_squad_cost": 101.0,
+  "current_squad_score": 52.05,
   "current_formation": "3-5-2",
   "suggested_transfers": [
     {
       "out": "Pickford",
       "in": "Verbruggen",
       "cost_diff": -0.5,
-      "net_gain": 2.48,
+      "net_gain": 2.44,
       "uses_free_transfer": true
     },
     {
       "out": "Konsa",
       "in": "Bogle",
-      "cost_diff": 0.3,
+      "cost_diff": 0.4,
       "net_gain": -2.23,
       "uses_free_transfer": false
     }
   ],
-  "analysis": "1) **Haaland** mant\u00e9m-se o diferencial \u00f3bvio (xpts90 3.75, bps90 31.3), apesar do calend\u00e1rio sem facilidades. **B.Fernandes** tem os dois pr\u00f3ximos jogos excelentes (NFO/SUN ambos dificuldade 2). **De Cuyper** oferece valor m\u00e1ximo (pre\u00e7o baixo, bons fixtures BHA). \u26a0 Vigiar **Hall** \u2014 xpts90 de apenas 0.57 sugere rendimento fraco face ao pre\u00e7o.\n\n2) **Haaland** (score 5.9). Score mais alto da lista, apesar dos fixtures 3+.\n\n3) **Pickford\u2192Verbruggen** vale claramente \u2014 ganho l\u00edquido 2.5 sem custo extra. Fazer primeiro (ou \u00fanico). **Konsa\u2192Bogle** n\u00e3o vale: paga -4 pontos por ganho l\u00edquido negativo (-2.2). Evitar."
+  "analysis": "1) **Haaland** mant\u00e9m-se indispens\u00e1vel (xpts90 3.75, bps90 31.3) apesar de tr\u00eas jogos de dificuldade 3. **B.Fernandes** tem calend\u00e1rio suave (NFO, SUN) e forma s\u00f3lida. **De Cuyper** \u00e9 o defesa com melhor xpts90 e calend\u00e1rio favor\u00e1vel (FUL, MUN). Risco a vigiar: **Rudoni** (\u26a0 75% de jogar \u2014 incerteza real).\n\n2) **Capit\u00e3o: Haaland** \u2014 score mais alto (5.9), xpts90 e bps90 superiores.\n\n3) **Pickford\u2192Verbruggen** vale claramente: custo negativo (-0.5), ganho l\u00edquido positivo (2.4), transfer\u00eancia livre. Fazer primeiro e imediatamente. **Konsa\u2192Bogle** n\u00e3o vale: paga chip de -4 pontos para ganho l\u00edquido negativo (-2.2). Evitar."
 }
