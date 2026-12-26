@@ -505,5 +505,44 @@
       "Calvert-Lewin",
       "N.Jackson"
     ]
+  },
+  {
+    "gameweek": 18,
+    "cost": 99.6,
+    "score": 56.11145759171757,
+    "squad_ids": [
+      109,
+      385,
+      115,
+      449,
+      566,
+      330,
+      534,
+      453,
+      426,
+      127,
+      53,
+      183,
+      411,
+      346,
+      166
+    ],
+    "squad_names": [
+      "Verbruggen",
+      "Trafford",
+      "De Cuyper",
+      "Hall",
+      "Silva",
+      "Bogle",
+      "Hume",
+      "Barnes",
+      "B.Fernandes",
+      "Gomez",
+      "Manzambi",
+      "Rudoni",
+      "Haaland",
+      "Calvert-Lewin",
+      "N.Jackson"
+    ]
   }
 ]
