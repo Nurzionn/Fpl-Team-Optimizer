@@ -544,5 +544,44 @@
       "Calvert-Lewin",
       "N.Jackson"
     ]
+  },
+  {
+    "gameweek": 19,
+    "cost": 99.3,
+    "score": 56.67855896972963,
+    "squad_ids": [
+      109,
+      572,
+      115,
+      330,
+      598,
+      534,
+      279,
+      453,
+      426,
+      127,
+      15,
+      53,
+      411,
+      346,
+      166
+    ],
+    "squad_names": [
+      "Verbruggen",
+      "Tzolakis",
+      "De Cuyper",
+      "Bogle",
+      "Elvedi",
+      "Hume",
+      "Ajayi",
+      "Barnes",
+      "B.Fernandes",
+      "Gomez",
+      "\u00d8degaard",
+      "Manzambi",
+      "Haaland",
+      "Calvert-Lewin",
+      "N.Jackson"
+    ]
   }
 ]
